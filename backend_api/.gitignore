@@ -6,6 +6,5 @@ node_modules/
 .env.production
 
 #miscellaneous
-/miscellaneous
 /config/db_prod.js
 /config/redis_prod.js

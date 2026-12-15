@@ -23,6 +23,8 @@
     "mysql2": "^3.24.2",
     "nodemon": "^3.1.11",
     "packages.json": "^0.0.1-security",
+    "pg": "^8.23.1",
+    "pg-hstore": "^2.3.4",
     "qrcode": "^1.5.4",
     "sequelize": "^6.37.7",
     "uuid": "^13.0.0"

@@ -65,7 +65,7 @@ router.get("/", auth(["teacher"]), async (req, res) => {
           include: [
             {
               model: Class,
-              where: { Id: classInfo.id },
+              where: { id: classInfo.id },
               through: { attributes: [] },
             },
           ],

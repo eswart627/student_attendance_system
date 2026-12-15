@@ -116,18 +116,14 @@ router.get("/session/:sessionId", auth(["teacher"]), async (req, res) => {
     }
 
     // 1. Fetch all class IDs attached to session
-    const classIds = session.classIds || []; // depends on your DB design
+    const classIds = (session.Classes || []).map((c) => c.id);
 
     // 2. Fetch all students in those classes
-    const enrolledStudents = await Student.findAll({
-      include: [
-        {
-          model: StudentCourses,
-          where: { courseId: session.courseId },
-          required: false,
-        },
-      ],
-    });
+    const enrolledStudents = classIds.length
+      ? await Student.findAll({
+          where: { classId: classIds },
+        })
+      : [];
 
     // 3. Fetch marked attendance
     const attendance = await Attendance.findAll({

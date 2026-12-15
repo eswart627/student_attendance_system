@@ -1,0 +1,24 @@
+SAP
+ 
+        Inst
+ 
+Stu        Bran      Teac
+      -    curs    -
+		-
+
+Trig: exm, pre
+(inf)(ntc)
+
+Marks? 
+
+Days: upd frm clndr auto
+      Cncl? 
+
+Central
+CNTRL?
+lg based?
+
+Template style?
+direct x
+Iot ? x
+
